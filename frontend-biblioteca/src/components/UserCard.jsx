@@ -21,7 +21,6 @@ export default function UserCard({ user, onBlock, onUnBlock, onManageLoans }) {
                     </div>
                 </div>
 
-                {/* Secțiunea de butoane din subsol */}
                 <div className="card-footer bg-white border-top-0 px-4 pb-4 d-flex gap-2">
                     {/* Butonul de Block/Unblock */}
                     <button
@@ -31,7 +30,6 @@ export default function UserCard({ user, onBlock, onUnBlock, onManageLoans }) {
                         {isBlocked ? 'Unblock' : 'Block'}
                     </button>
 
-                    {/* BUTONUL NOU: Deschide modalul de împrumuturi */}
                     <button
                         onClick={() => onManageLoans(user)}
                         className="btn btn-sm btn-outline-primary fw-bold flex-grow-1"
